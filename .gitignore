@@ -1,0 +1,31 @@
+# Environment variables & local secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & WAL journal files (user data stays local only)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Vercel local CLI link & build artifacts
+.vercel
+
+# OS, editor, and log artifacts
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
